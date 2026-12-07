@@ -148,9 +148,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yunbuucuu&show_icons=true&locale=cn&card_width=760&bg_color=141414&title_color=ffffff&text_color=d4d4d4&icon_color=ffffff&border_color=3a3a3a&ring_color=ffffff&border_radius=4">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yunbuucuu&show_icons=true&locale=cn&card_width=760&bg_color=ececec&title_color=111111&text_color=262626&icon_color=111111&border_color=111111&ring_color=111111&border_radius=4">
-    <img alt="yunbuucuu 的 GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=yunbuucuu&show_icons=true&locale=cn&card_width=760&bg_color=ececec&title_color=111111&text_color=262626&icon_color=111111&border_color=111111&ring_color=111111&border_radius=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yunbuucuu/yunbuucuu/output/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yunbuucuu/yunbuucuu/output/github-stats-light.svg">
+    <img alt="yunbuucuu 的 GitHub 统计" src="https://raw.githubusercontent.com/yunbuucuu/yunbuucuu/output/github-stats-light.svg" width="100%">
   </picture>
 </div>
 

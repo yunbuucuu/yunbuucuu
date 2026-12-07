@@ -1,4 +1,4 @@
-name: Generate Monochrome Contribution Snake
+name: Generate Monochrome Profile SVGs
 
 on:
   schedule:
@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate Monochrome Dark & Light Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -26,7 +29,12 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#161616,#2f2f2f,#5c5c5c,#9a9a9a,#ffffff
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#111111&color_dots=#ebebeb,#cfcfcf,#969696,#525252,#111111
 
-      - name: Push SVGs to output branch
+      - name: Generate Monochrome Dark & Light Stats SVGs
+        run: python3 scripts/generate_stats.py --user "${{ github.repository_owner }}" --out-dir dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push all SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
